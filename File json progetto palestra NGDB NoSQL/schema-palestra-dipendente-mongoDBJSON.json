@@ -1,0 +1,117 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "_id",
+      "attivita_extra",
+      "cf",
+      "cognome",
+      "data_nascita",
+      "nome",
+      "orari",
+      "ore_lavoro",
+      "professione",
+      "ruolo",
+      "stipendio"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "string"
+      },
+      "attivita_extra": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "properties": {
+            "costo": {
+              "bsonType": [
+                "decimal",
+                "double"
+              ]
+            },
+            "nome": {
+              "bsonType": "string"
+            },
+            "orari": {
+              "bsonType": "array",
+              "items": {
+                "bsonType": "object",
+                "properties": {
+                  "giorno": {
+                    "bsonType": "string"
+                  },
+                  "ora_fine": {
+                    "bsonType": "string"
+                  },
+                  "ora_inizio": {
+                    "bsonType": "string"
+                  }
+                },
+                "required": [
+                  "giorno",
+                  "ora_fine",
+                  "ora_inizio"
+                ]
+              }
+            }
+          },
+          "required": [
+            "orari"
+          ]
+        }
+      },
+      "cf": {
+        "bsonType": "string"
+      },
+      "cognome": {
+        "bsonType": "string"
+      },
+      "data_nascita": {
+        "bsonType": "date"
+      },
+      "nome": {
+        "bsonType": "string"
+      },
+      "orari": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "properties": {
+            "giorno": {
+              "bsonType": "string"
+            },
+            "ora_fine": {
+              "bsonType": "string"
+            },
+            "ora_inizio": {
+              "bsonType": "string"
+            }
+          },
+          "required": [
+            "giorno",
+            "ora_fine",
+            "ora_inizio"
+          ]
+        }
+      },
+      "ore_lavoro": {
+        "bsonType": [
+          "decimal",
+          "int"
+        ]
+      },
+      "professione": {
+        "bsonType": "string"
+      },
+      "ruolo": {
+        "bsonType": "string"
+      },
+      "stipendio": {
+        "bsonType": [
+          "decimal",
+          "int"
+        ]
+      }
+    }
+  }
+}

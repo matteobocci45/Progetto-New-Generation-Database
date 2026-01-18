@@ -1,0 +1,334 @@
+[{
+  "_id": "bjj",
+  "nome": "bjj",
+  "prezzo": {
+    "$numberDecimal": "40.00"
+  },
+  "descrizione": "Sport da combattimento e metodo di difesa personale",
+  "num_partecipanti": 10,
+  "dipendenti": [
+    "SBRMRC90M07A271H"
+  ],
+  "orari": [
+    {
+      "giorno": "giovedi",
+      "ora_inizio": "13:30:00",
+      "ora_fine": "14:30:00"
+    },
+    {
+      "giorno": "giovedi",
+      "ora_inizio": "19:00:00",
+      "ora_fine": "20:00:00"
+    },
+    {
+      "giorno": "lunedi",
+      "ora_inizio": "20:00:00",
+      "ora_fine": "21:30:00"
+    },
+    {
+      "giorno": "martedi",
+      "ora_inizio": "13:30:00",
+      "ora_fine": "14:30:00"
+    },
+    {
+      "giorno": "mercoledi",
+      "ora_inizio": "20:00:00",
+      "ora_fine": "21:30:00"
+    },
+    {
+      "giorno": "sabato",
+      "ora_inizio": "14:30:00",
+      "ora_fine": "15:30:00"
+    }
+  ],
+  "clienti": [
+    "GCMLNZ98H12G920R",
+    "LCNBTR92R48A271G"
+  ]
+},
+{
+  "_id": "bjj kids",
+  "nome": "bjj kids",
+  "prezzo": {
+    "$numberDecimal": "28.00"
+  },
+  "descrizione": "Corso bjj riservato ai bambini dai 5 ai 12 anni",
+  "num_partecipanti": 20,
+  "dipendenti": [
+    "RNLLCU02R15G157K"
+  ],
+  "orari": [
+    {
+      "giorno": "giovedi",
+      "ora_inizio": "17:00:00",
+      "ora_fine": "18:00:00"
+    },
+    {
+      "giorno": "martedi",
+      "ora_inizio": "17:00:00",
+      "ora_fine": "18:00:00"
+    },
+    {
+      "giorno": "sabato",
+      "ora_inizio": "15:00:00",
+      "ora_fine": "16:00:00"
+    }
+  ],
+  "clienti": []
+},
+{
+  "_id": "bjj teen",
+  "nome": "bjj teen",
+  "prezzo": {
+    "$numberDecimal": "32.00"
+  },
+  "descrizione": "Corso bjj riservato ai ragazzi dai 13 ai 18 anni",
+  "num_partecipanti": 12,
+  "dipendenti": [
+    "NGRNDR95A28C100S"
+  ],
+  "orari": [
+    {
+      "giorno": "lunedi",
+      "ora_inizio": "17:00:00",
+      "ora_fine": "18:00:00"
+    },
+    {
+      "giorno": "mercoledi",
+      "ora_inizio": "17:00:00",
+      "ora_fine": "18:00:00"
+    },
+    {
+      "giorno": "venerdi",
+      "ora_inizio": "17:00:00",
+      "ora_fine": "18:00:00"
+    }
+  ],
+  "clienti": []
+},
+{
+  "_id": "combat training",
+  "nome": "combat training",
+  "prezzo": {
+    "$numberDecimal": "25.00"
+  },
+  "descrizione": "Addestramento al combattimento",
+  "num_partecipanti": 10,
+  "dipendenti": [
+    "TPOSMN88B14L500V"
+  ],
+  "orari": [
+    {
+      "giorno": "lunedi",
+      "ora_inizio": "13:30:00",
+      "ora_fine": "14:30:00"
+    },
+    {
+      "giorno": "mercoledi",
+      "ora_inizio": "13:30:00",
+      "ora_fine": "14:30:00"
+    },
+    {
+      "giorno": "venerdi",
+      "ora_inizio": "13:30:00",
+      "ora_fine": "14:30:00"
+    }
+  ],
+  "clienti": [
+    "GTTMTT90A05F552A"
+  ]
+},
+{
+  "_id": "fitboxe",
+  "nome": "fitboxe",
+  "prezzo": {
+    "$numberDecimal": "30.00"
+  },
+  "descrizione": "Metodo di allenamento fitness",
+  "num_partecipanti": 8,
+  "dipendenti": [
+    "MCALSM88R15D643F"
+  ],
+  "orari": [],
+  "clienti": []
+},
+{
+  "_id": "functional boxe",
+  "nome": "functional boxe",
+  "prezzo": {
+    "$numberDecimal": "30.00"
+  },
+  "descrizione": "Allennamento ad alta intensita",
+  "num_partecipanti": 10,
+  "dipendenti": [
+    "CSTSRA98R49A271H"
+  ],
+  "orari": [
+    {
+      "giorno": "giovedi",
+      "ora_inizio": "20:00:00",
+      "ora_fine": "21:00:00"
+    },
+    {
+      "giorno": "martedi",
+      "ora_inizio": "20:00:00",
+      "ora_fine": "21:00:00"
+    }
+  ],
+  "clienti": [
+    "DMEMTT94C07A271C"
+  ]
+},
+{
+  "_id": "grappling",
+  "nome": "grappling",
+  "prezzo": {
+    "$numberDecimal": "20.00"
+  },
+  "descrizione": "Stile di lotta",
+  "num_partecipanti": 2,
+  "dipendenti": [
+    "QNTFRC96H22A271H"
+  ],
+  "orari": [
+    {
+      "giorno": "martedi",
+      "ora_inizio": "19:00:00",
+      "ora_fine": "21:00:00"
+    },
+    {
+      "giorno": "venerdi",
+      "ora_inizio": "20:00:00",
+      "ora_fine": "21:30:00"
+    }
+  ],
+  "clienti": []
+},
+{
+  "_id": "muay thai",
+  "nome": "muay thai",
+  "prezzo": {
+    "$numberDecimal": "40.00"
+  },
+  "descrizione": "Sport di combattimento, arte marziale",
+  "num_partecipanti": 15,
+  "dipendenti": [
+    "CNNSML91P25C770W"
+  ],
+  "orari": [
+    {
+      "giorno": "lunedi",
+      "ora_inizio": "18:00:00",
+      "ora_fine": "19:00:00"
+    },
+    {
+      "giorno": "mercoledi",
+      "ora_inizio": "18:00:00",
+      "ora_fine": "19:00:00"
+    },
+    {
+      "giorno": "venerdi",
+      "ora_inizio": "18:00:00",
+      "ora_fine": "19:00:00"
+    }
+  ],
+  "clienti": [
+    "MROMRC85E04D542F"
+  ]
+},
+{
+  "_id": "pilates",
+  "nome": "pilates",
+  "prezzo": {
+    "$numberDecimal": "40.00"
+  },
+  "descrizione": "Modo in cui il metodo incoraggia l'uso della mente per controllare i muscoli",
+  "num_partecipanti": 7,
+  "dipendenti": [
+    "TSSVNC88M41A271S"
+  ],
+  "orari": [
+    {
+      "giorno": "lunedi",
+      "ora_inizio": "07:30:00",
+      "ora_fine": "08:30:00"
+    },
+    {
+      "giorno": "mercoledi",
+      "ora_inizio": "07:30:00",
+      "ora_fine": "08:30:00"
+    },
+    {
+      "giorno": "venerdi",
+      "ora_inizio": "07:30:00",
+      "ora_fine": "08:30:00"
+    }
+  ],
+  "clienti": []
+},
+{
+  "_id": "zumba",
+  "nome": "zumba",
+  "prezzo": {
+    "$numberDecimal": "30.00"
+  },
+  "descrizione": "Lezione di fitness musicale che utilizza i movimenti della musica afro-caraibica",
+  "num_partecipanti": 10,
+  "dipendenti": [
+    "MVTCLI88C07A271B"
+  ],
+  "orari": [
+    {
+      "giorno": "giovedi",
+      "ora_inizio": "18:00:00",
+      "ora_fine": "19:00:00"
+    },
+    {
+      "giorno": "martedi",
+      "ora_inizio": "18:00:00",
+      "ora_fine": "19:00:00"
+    },
+    {
+      "giorno": "sabato",
+      "ora_inizio": "13:30:00",
+      "ora_fine": "14:30:00"
+    }
+  ],
+  "clienti": []
+},
+{
+  "_id": "krav maga",
+  "nome": "krav maga",
+  "prezzo": 60,
+  "descrizione": "Sistema di difesa personale progettato per essere efficace in situazioni di combattimento ravvicinato.",
+  "num_partecipanti": 7,
+  "dipendenti": [
+    "CRTNDR89R30D542I"
+  ],
+  "orari": [
+    {
+      "giorno": "lunedi",
+      "ora_inizio": "20:00:00",
+      "ora_fine": "21:30:00"
+    },
+    {
+      "giorno": "martedi",
+      "ora_inizio": "19:30:00",
+      "ora_fine": "20:30:00"
+    },
+    {
+      "giorno": "mercoledi",
+      "ora_inizio": "20:00:00",
+      "ora_fine": "21:30:00"
+    }
+  ],
+  "clienti": [
+    "BBRMTT98P01D542H",
+    "BCCMTT98S10C770S",
+    "BNCLNR90B60A271C",
+    "BRNFPP97H16D488E",
+    "CPNLNZ98B12C770C",
+    "GRTBRS92D43B734O",
+    "NTNLRZ98R44I156Z"
+  ]
+}]

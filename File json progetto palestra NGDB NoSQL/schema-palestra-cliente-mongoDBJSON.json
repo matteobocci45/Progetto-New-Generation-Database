@@ -1,0 +1,221 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "_id",
+      "abbonamenti",
+      "cf",
+      "cognome",
+      "data_nascita",
+      "data_registrazione",
+      "iscrizioni",
+      "nome",
+      "professione",
+      "scheda_personale",
+      "schede_tecniche",
+      "sesso"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "string"
+      },
+      "abbonamenti": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "properties": {
+            "ID_abbonamento": {
+              "bsonType": "int"
+            },
+            "n_ingressi_disp": {
+              "bsonType": "int"
+            },
+            "n_ingressi_eff": {
+              "bsonType": "int"
+            },
+            "prezzo": {
+              "bsonType": [
+                "decimal",
+                "int"
+              ]
+            },
+            "scadenza": {
+              "bsonType": "date"
+            },
+            "tipologia": {
+              "bsonType": "string"
+            }
+          },
+          "required": [
+            "ID_abbonamento",
+            "prezzo",
+            "tipologia"
+          ]
+        }
+      },
+      "cf": {
+        "bsonType": "string"
+      },
+      "cognome": {
+        "bsonType": "string"
+      },
+      "data_nascita": {
+        "bsonType": "date"
+      },
+      "data_registrazione": {
+        "bsonType": "date"
+      },
+      "iscrizioni": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "properties": {
+            "data_iscrizione": {
+              "bsonType": "date"
+            },
+            "ID_iscrizione": {
+              "bsonType": "int"
+            },
+            "prezzo": {
+              "bsonType": [
+                "decimal",
+                "int"
+              ]
+            },
+            "scadenza_iscrizione": {
+              "bsonType": "date"
+            }
+          },
+          "required": [
+            "data_iscrizione",
+            "ID_iscrizione",
+            "prezzo",
+            "scadenza_iscrizione"
+          ]
+        }
+      },
+      "nome": {
+        "bsonType": "string"
+      },
+      "professione": {
+        "bsonType": "string"
+      },
+      "scheda_personale": {
+        "bsonType": "object",
+        "properties": {
+          "altezza": {
+            "bsonType": [
+              "decimal",
+              "int"
+            ]
+          },
+          "cod_scheda_p": {
+            "bsonType": "int"
+          },
+          "malattie": {
+            "bsonType": "array",
+            "items": {
+              "bsonType": "string"
+            }
+          },
+          "n_allenamenti": {
+            "bsonType": [
+              "decimal",
+              "int"
+            ]
+          },
+          "obiettivi": {
+            "bsonType": "string"
+          },
+          "peso": {
+            "bsonType": [
+              "decimal",
+              "int"
+            ]
+          },
+          "sport_praticati": {
+            "bsonType": "string"
+          },
+          "sport_raticati": {
+            "bsonType": "string"
+          },
+          "tempo_a_disposizione": {
+            "bsonType": "string"
+          }
+        },
+        "required": [
+          "altezza",
+          "cod_scheda_p",
+          "n_allenamenti",
+          "obiettivi",
+          "peso",
+          "tempo_a_disposizione"
+        ]
+      },
+      "schede_tecniche": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "properties": {
+            "cod_scheda_tecnica": {
+              "bsonType": "int"
+            },
+            "data_inizio": {
+              "bsonType": "date"
+            },
+            "data_rinnovo": {
+              "bsonType": "date"
+            },
+            "esercizi": {
+              "bsonType": "array",
+              "items": {
+                "bsonType": "object",
+                "properties": {
+                  "allenamento": {
+                    "bsonType": [
+                      "decimal",
+                      "int"
+                    ]
+                  },
+                  "descrizione": {
+                    "bsonType": "string"
+                  },
+                  "nome": {
+                    "bsonType": "string"
+                  },
+                  "ripetizioni": {
+                    "bsonType": [
+                      "decimal",
+                      "int"
+                    ]
+                  },
+                  "serie": {
+                    "bsonType": [
+                      "decimal",
+                      "int"
+                    ]
+                  }
+                },
+                "required": [
+                  "allenamento",
+                  "nome",
+                  "ripetizioni",
+                  "serie"
+                ]
+              }
+            }
+          },
+          "required": [
+            "cod_scheda_tecnica",
+            "data_inizio",
+            "data_rinnovo",
+            "esercizi"
+          ]
+        }
+      },
+      "sesso": {
+        "bsonType": "string"
+      }
+    }
+  }
+}

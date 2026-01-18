@@ -1,0 +1,69 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "_id",
+      "clienti",
+      "descrizione",
+      "dipendenti",
+      "nome",
+      "num_partecipanti",
+      "orari",
+      "prezzo"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "string"
+      },
+      "clienti": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "string"
+        }
+      },
+      "descrizione": {
+        "bsonType": "string"
+      },
+      "dipendenti": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "string"
+        }
+      },
+      "nome": {
+        "bsonType": "string"
+      },
+      "num_partecipanti": {
+        "bsonType": "int"
+      },
+      "orari": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "properties": {
+            "giorno": {
+              "bsonType": "string"
+            },
+            "ora_fine": {
+              "bsonType": "string"
+            },
+            "ora_inizio": {
+              "bsonType": "string"
+            }
+          },
+          "required": [
+            "giorno",
+            "ora_fine",
+            "ora_inizio"
+          ]
+        }
+      },
+      "prezzo": {
+        "bsonType": [
+          "decimal",
+          "int"
+        ]
+      }
+    }
+  }
+}
